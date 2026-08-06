@@ -1,3 +1,8 @@
+## License
+
+This work is licensed under the
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)][Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
 # data-science-engineering-dl-complete-study-material-2026-edition
 
 Deep Learning — Complete Study Material (2026 Edition): **Course Prerequisite:** This course assumes you've completed the Machine Learning course (or have equivalent knowledge of supervised learning, gradient descent basics, and evaluation metrics). We build directly on those foundations.
